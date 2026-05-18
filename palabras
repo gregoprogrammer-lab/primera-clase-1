@@ -1,0 +1,14 @@
+meme_dict = {
+    "ROFL":"una respuesta a unabroma",
+    "CREEPY":"aterrador,sinsero",
+    "SHEESH":"ligera desaprobación",
+    "AGGRO":"ponerse/agresivo",
+    "LOL":"una respursta a algo grasioso",
+    "CRINGE":"algo raro o embarazoso"}
+word = input("Escribe una palabra que no entiendas (¡con mayúsculas!): ")
+if word in meme_dict.keys():
+   print("significado de ",word,meme_dict[word])
+else:
+   print("la palabra no ha sido encontrada")
+
+
